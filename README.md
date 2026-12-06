@@ -14,8 +14,8 @@ des corrections rayon par rayon) se trouve dans
 |---|---|
 | SDA des 3 capteurs | A4 |
 | SCL des 3 capteurs | A5 |
-| SHDN capteur de saut | D6 |
-| SHDN capteur gauche | D9 |
+| SHDN capteur de saut | D9 |
+| SHDN capteur gauche | D6 |
 | SHDN capteur droit | D4 |
 | Bouton (vers GND) | D5 |
 

@@ -4,7 +4,7 @@
 #include <Wire.h>
 
 const int SHDN[3] = {6, 9, 4};
-const char *NOM[3] = {"saut", "gauche", "droite"};
+const char *NOM[3] = {"gauche", "saut", "droite"};  // D6, D9, D4
 
 void scan(const __FlashStringHelper *titre) {
   Serial.print(titre); Serial.print(F(" -> "));

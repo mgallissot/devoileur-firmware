@@ -5,7 +5,7 @@
 // Câblage :
 //   SDA des 3 capteurs -> A4           SCL des 3 capteurs -> A5
 //   VIN -> 5V (modules avec régulateur/adaptateur de niveau) GND -> GND
-//   SHDN saut -> D6   SHDN gauche -> D9   SHDN droite -> D4
+//   SHDN saut -> D9   SHDN gauche -> D6   SHDN droite -> D4
 //   Broche GPIO des capteurs : non branchée
 //   Bouton : bouton poussoir entre D5 et GND
 //
@@ -37,7 +37,7 @@
 #include <Wire.h>
 #include <Adafruit_VL6180X.h>
 
-const int SHDN_SAUT = 6, SHDN_GAUCHE = 9, SHDN_DROITE = 4;
+const int SHDN_SAUT = 9, SHDN_GAUCHE = 6, SHDN_DROITE = 4;
 const int PIN_BOUTON = 5;
 
 const uint8_t  CONVERGENCE_MAX_MS = 12;   // au-delà, mesure abandonnée (invalide)
